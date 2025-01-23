@@ -20,7 +20,7 @@ Moment of Us is a mobile journaling app designed for individuals and couples to 
 
 To get started with the MomentOfUs-API project, please refer to the following:
 
-* **[Link to the README in the MomentOfUs-API repository]**
+* **[Readme](https://github.com/Abdullahtariq11/MomentOfUs-Backend)**
 
 ## Contact
 
